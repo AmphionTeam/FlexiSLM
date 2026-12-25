@@ -2,6 +2,7 @@
 
 [English](README.md) | **中文**
 
+[![EMNLP 2026 Paper](https://img.shields.io/badge/EMNLP_2026-ACL_Anthology-blue)](https://aclanthology.org/2026.emnlp-main.497/)
 [![arXiv Paper](https://img.shields.io/badge/arXiv_Paper-2606.31247-b31b1b)](https://arxiv.org/abs/2606.31247)
 [![demo page](https://img.shields.io/badge/Demo_Page-Github.io-blue)](https://flexislm.github.io)
 [![dataset](https://img.shields.io/badge/Data-yellow?logo=huggingface&logoColor=white)](https://huggingface.co/FlexiSLM/datasets)
@@ -452,11 +453,32 @@ python -m src.eval config/eval_benchmarks_6_25hz.yaml
 如果本工作对你有帮助，欢迎引用：
 
 ```bibtex
-@article{li2026flexislm,
-  title={FlexiSLM: A Spoken Language Model with Dynamic and Controllable Frame Rates},
-  author={Li, Jiaqi and Wang, Chaoren and Tian, Xiaohai and Chen, Mingjie and Liang, Xinyu and Li, Xu and Lin, Yufan and Qiu, Junwen and Zhang, Jun and Lu, Lu and others},
-  journal={arXiv preprint arXiv:2606.31247},
-  year={2026}
+@inproceedings{li-etal-2026-flexislm,
+  title = "{F}lexi{SLM}: A Spoken Language Model with Dynamic and Controllable Frame Rates",
+  author = "Li, Jiaqi and
+    Wang, Chaoren and
+    Tian, Xiaohai and
+    Chen, Mingjie and
+    Liang, Xinyu and
+    Li, Xu and
+    Lin, Yufan and
+    Qiu, Junwen and
+    Zhang, Jun and
+    Lu, Lu and
+    Wu, Zhizheng",
+  editor = "Lee, Hung-Yi and
+    Dev, Sunipa and
+    Li, Junyi Jessy and
+    Elliott, Desmond",
+  booktitle = "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+  month = oct,
+  year = "2026",
+  address = "Budapest, Hungary",
+  publisher = "Association for Computational Linguistics",
+  url = "https://aclanthology.org/2026.emnlp-main.497/",
+  doi = "10.18653/2026.emnlp-main.497",
+  pages = "11417--11440",
+  ISBN = "979-8-89176-459-0"
 }
 ```
 
